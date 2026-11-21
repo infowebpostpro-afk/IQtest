@@ -38,36 +38,19 @@ export default function AbstractReasoningTestPage() {
         inLanguage: 'en',
       },
       {
-        '@type': 'Quiz',
-        '@id': 'https://theiqtest.org/abstract-reasoning-test#quiz',
+        '@type': 'WebApplication',
+        '@id': 'https://theiqtest.org/abstract-reasoning-test#app',
         name: 'Abstract Reasoning Test – 20 Visual Questions With Instant Answers',
         description:
           'A free visual assessment platform evaluating figure sequences, 2x2 and 3x3 matrices, odd-one-out figures, and visual analogies with vector SVG graphics and worked explanations.',
-        educationalLevel: 'General Public',
-        timeRequired: 'PT15M',
-        typicalAgeRange: '16-',
-        hasPart: [
-          {
-            '@type': 'Question',
-            name: 'Figure Sequences & Progressive Rotations',
-            eduQuestionType: 'Multiple choice',
-          },
-          {
-            '@type': 'Question',
-            name: 'Matrix Reasoning (2x2 & 3x3 Grids)',
-            eduQuestionType: 'Multiple choice',
-          },
-          {
-            '@type': 'Question',
-            name: 'Odd-One-Out Topological Identification',
-            eduQuestionType: 'Multiple choice',
-          },
-          {
-            '@type': 'Question',
-            name: 'Visual Analogies & Shape Transformations',
-            eduQuestionType: 'Multiple choice',
-          },
-        ],
+        applicationCategory: 'EducationalApplication',
+        operatingSystem: 'All',
+        browserRequirements: 'Requires JavaScript. Requires HTML5.',
+        offers: {
+          '@type': 'Offer',
+          price: '0',
+          priceCurrency: 'USD',
+        },
       },
       {
         '@type': 'FAQPage',

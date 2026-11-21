@@ -38,36 +38,19 @@ export default function QuickIQTestPage() {
         inLanguage: 'en',
       },
       {
-        '@type': 'Quiz',
-        '@id': 'https://theiqtest.org/quick-iq-test#quiz',
+        '@type': 'WebApplication',
+        '@id': 'https://theiqtest.org/quick-iq-test#app',
         name: 'Quick IQ Test – 10 Questions in About 5 Minutes',
         description:
           'A short 10-question reasoning practice test covering numerical sequences, abstract patterns, logical deductions, and spatial rotations with free instant scoring.',
-        educationalLevel: 'General Public',
-        timeRequired: 'PT5M',
-        typicalAgeRange: '16-',
-        hasPart: [
-          {
-            '@type': 'Question',
-            name: 'Numerical Reasoning Sequence',
-            eduQuestionType: 'Multiple choice',
-          },
-          {
-            '@type': 'Question',
-            name: 'Abstract Visual Pattern',
-            eduQuestionType: 'Multiple choice',
-          },
-          {
-            '@type': 'Question',
-            name: 'Deductive Logic Statement',
-            eduQuestionType: 'Multiple choice',
-          },
-          {
-            '@type': 'Question',
-            name: 'Spatial Mental Rotation',
-            eduQuestionType: 'Multiple choice',
-          },
-        ],
+        applicationCategory: 'EducationalApplication',
+        operatingSystem: 'All',
+        browserRequirements: 'Requires JavaScript. Requires HTML5.',
+        offers: {
+          '@type': 'Offer',
+          price: '0',
+          priceCurrency: 'USD',
+        },
       },
       {
         '@type': 'FAQPage',

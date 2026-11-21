@@ -38,36 +38,19 @@ export default function LogicalReasoningTestPage() {
         inLanguage: 'en',
       },
       {
-        '@type': 'Quiz',
-        '@id': 'https://theiqtest.org/logical-reasoning-test#quiz',
+        '@type': 'WebApplication',
+        '@id': 'https://theiqtest.org/logical-reasoning-test#app',
         name: 'Logical Reasoning Test – 20 Questions With Free Instant Results',
         description:
           'A comprehensive 20-question practice assessment covering deductive syllogisms, conditional if-then logic, arrangement constraints, and inductive sequences with instant scoring and explanations.',
-        educationalLevel: 'General Public',
-        timeRequired: 'PT15M',
-        typicalAgeRange: '16-',
-        hasPart: [
-          {
-            '@type': 'Question',
-            name: 'Deductive Reasoning and Syllogisms',
-            eduQuestionType: 'Multiple choice',
-          },
-          {
-            '@type': 'Question',
-            name: 'Conditional Logic and If-Then Rules',
-            eduQuestionType: 'Multiple choice',
-          },
-          {
-            '@type': 'Question',
-            name: 'Ordering and Arrangement Constraints',
-            eduQuestionType: 'Multiple choice',
-          },
-          {
-            '@type': 'Question',
-            name: 'Inductive Reasoning and Numerical Sequences',
-            eduQuestionType: 'Multiple choice',
-          },
-        ],
+        applicationCategory: 'EducationalApplication',
+        operatingSystem: 'All',
+        browserRequirements: 'Requires JavaScript. Requires HTML5.',
+        offers: {
+          '@type': 'Offer',
+          price: '0',
+          priceCurrency: 'USD',
+        },
       },
       {
         '@type': 'FAQPage',

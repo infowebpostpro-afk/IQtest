@@ -38,46 +38,19 @@ export default function SpatialReasoningTestPage() {
         inLanguage: 'en',
       },
       {
-        '@type': 'Quiz',
-        '@id': 'https://theiqtest.org/spatial-reasoning-test#quiz',
+        '@type': 'WebApplication',
+        '@id': 'https://theiqtest.org/spatial-reasoning-test#app',
         name: 'Spatial Reasoning Test – 20 Visual Questions With Instant Answers',
         description:
           'A free visual assessment platform evaluating mental rotation, cube folding nets, mirror reflections, paper folding, orthographic views, and 3D block counting.',
-        educationalLevel: 'General Public',
-        timeRequired: 'PT15M',
-        typicalAgeRange: '16-',
-        hasPart: [
-          {
-            '@type': 'Question',
-            name: 'Mental Rotation of 2D and 3D Objects',
-            eduQuestionType: 'Multiple choice',
-          },
-          {
-            '@type': 'Question',
-            name: 'Cube Folding and 6-Square Nets',
-            eduQuestionType: 'Multiple choice',
-          },
-          {
-            '@type': 'Question',
-            name: 'Mirror Reflections Across Declared Axes',
-            eduQuestionType: 'Multiple choice',
-          },
-          {
-            '@type': 'Question',
-            name: 'Paper Folding & Hole Punch Patterns',
-            eduQuestionType: 'Multiple choice',
-          },
-          {
-            '@type': 'Question',
-            name: 'Orthographic Views & 3D Projections',
-            eduQuestionType: 'Multiple choice',
-          },
-          {
-            '@type': 'Question',
-            name: 'Block Counting with Solid Base Columns',
-            eduQuestionType: 'Multiple choice',
-          },
-        ],
+        applicationCategory: 'EducationalApplication',
+        operatingSystem: 'All',
+        browserRequirements: 'Requires JavaScript. Requires HTML5.',
+        offers: {
+          '@type': 'Offer',
+          price: '0',
+          priceCurrency: 'USD',
+        },
       },
       {
         '@type': 'FAQPage',

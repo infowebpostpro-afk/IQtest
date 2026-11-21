@@ -327,7 +327,7 @@ export const AverageIQByAgeHero: React.FC = () => {
                     <Sparkles className="w-4 h-4" />
                   </div>
                   <div>
-                    <h4 className="text-xs font-bold text-[#07152F]">Curious about your reasoning?</h4>
+                    <p className="text-xs font-bold text-[#07152F]">Curious about your reasoning?</p>
                     <p className="text-[11px] text-[#60718B]">Try our 20-question practice assessment</p>
                   </div>
                 </div>

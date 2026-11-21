@@ -92,6 +92,9 @@ export default function IQPracticeQuestionsPage() {
         {/* Compact Hero Section */}
         <PracticeHero />
 
+        {/* Semantic H2 for Accessibility & SEO Heading Structure */}
+        <h2 className="sr-only">Interactive Reasoning Question Bank</h2>
+
         {/* Main Practice Container wrapped in Suspense for search params */}
         <Suspense
           fallback={

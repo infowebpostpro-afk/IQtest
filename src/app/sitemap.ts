@@ -61,6 +61,18 @@ export default function sitemap(): MetadataRoute.Sitemap {
       priority: 0.8,
     },
     {
+      url: absoluteUrl('/what-is-iq'),
+      lastModified: '2026-11-26',
+      changeFrequency: 'monthly',
+      priority: 0.8,
+    },
+    {
+      url: absoluteUrl('/how-to-test-your-iq'),
+      lastModified: '2026-11-26',
+      changeFrequency: 'monthly',
+      priority: 0.8,
+    },
+    {
       url: absoluteUrl('/iq-practice-questions'),
       lastModified: baselineDate,
       changeFrequency: 'weekly',

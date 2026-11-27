@@ -98,6 +98,20 @@ const TOOLS_ITEMS: NavItem[] = [
     icon: BookOpen,
     badge: 'Guide',
   },
+  {
+    title: 'What Is IQ?',
+    href: '/what-is-iq',
+    description: 'Comprehensive educational guide to IQ meaning, cognitive domains, scoring, and history.',
+    icon: BookOpen,
+    badge: 'Guide',
+  },
+  {
+    title: 'How to Test Your IQ',
+    href: '/how-to-test-your-iq',
+    description: 'Complete guide to online, home-based, and professional IQ testing methods.',
+    icon: BookOpen,
+    badge: 'Guide',
+  },
 ];
 
 interface HeaderProps {

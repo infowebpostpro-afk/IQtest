@@ -178,6 +178,24 @@ export const Footer: React.FC = () => {
                   <span>Average IQ by Age</span>
                 </Link>
               </li>
+              <li>
+                <Link
+                  href="/what-is-iq"
+                  className="text-slate-300 hover:text-white hover:translate-x-0.5 inline-flex items-center gap-1.5 transition-all"
+                >
+                  <BookOpen className="w-3.5 h-3.5 text-indigo-400" />
+                  <span>What Is IQ?</span>
+                </Link>
+              </li>
+              <li>
+                <Link
+                  href="/how-to-test-your-iq"
+                  className="text-slate-300 hover:text-white hover:translate-x-0.5 inline-flex items-center gap-1.5 transition-all"
+                >
+                  <BookOpen className="w-3.5 h-3.5 text-teal-400" />
+                  <span>How to Test Your IQ</span>
+                </Link>
+              </li>
             </ul>
           </div>
 
